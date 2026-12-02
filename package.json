@@ -42,20 +42,20 @@
   },
   "homepage": "https://github.com/pirasanthan-jesugeevegan/agentic-playwright-framework#readme",
   "devDependencies": {
-    "@eslint/js": "^9.39.5",
-    "@playwright/test": "^1.63.0",
-    "@types/node": "^22.20.1",
-    "allure-commandline": "^2.30.0",
-    "allure-playwright": "3.12.0",
-    "eslint": "^9.39.5",
-    "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-playwright": "^2.11.0",
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
+    "allure-commandline": "^2.46.2",
+    "allure-playwright": "3.15.0",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "eslint-plugin-playwright": "^2.12.2",
     "husky": "^9.1.7",
-    "lint-staged": "^17.5.1",
-    "prettier": "^3.9.6",
-    "typescript": "^5.9.3",
-    "typescript-eslint": "^8.70.0",
-    "zod": "^4.6.1"
+    "lint-staged": "^17.6.3",
+    "prettier": "^3.10.1",
+    "typescript": "^7.0.2",
+    "typescript-eslint": "^8.74.0",
+    "zod": "^4.6.7"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.127.0"
